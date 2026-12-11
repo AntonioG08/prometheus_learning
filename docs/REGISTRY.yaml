@@ -1,0 +1,39 @@
+# Registro de documentos de Prometheus
+# Todo documento nuevo se agrega aquí en el mismo cambio (ver CONVENCIONES.md).
+# Estados: borrador | en revisión | aprobado | implementado | obsoleto | reemplazado
+
+version: 1
+updated: 2026-12-10
+
+documents:
+  - id: docs-index
+    title: Índice de documentación
+    type: index
+    status: borrador
+    path: README.md
+
+  - id: constitution
+    title: Constitución de Prometheus
+    type: constitution
+    status: borrador
+    version: "0.1"
+    path: constitution.md
+
+  - id: conventions
+    title: Convenciones
+    type: conventions
+    status: borrador
+    path: CONVENCIONES.md
+
+  - id: documentation-plan
+    title: Plan de documentación
+    type: plan
+    status: borrador
+    path: documentation-plan.md
+
+  - id: product-brief
+    title: Brief de producto
+    type: product
+    status: borrador
+    path: product/product-brief.md
+    related: [constitution]
