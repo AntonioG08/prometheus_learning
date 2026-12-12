@@ -1,0 +1,20 @@
+[project]
+name = "prometheus-backend"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Antonio Gomez Ruiz",email = "togoruiz08@hotmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "django (>=6.1,<7.0)",
+    "django-environ (>=0.14.0,<0.15.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
