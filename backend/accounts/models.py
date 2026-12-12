@@ -48,6 +48,14 @@ class UserStatus(models.TextChoices):
     SUSPENDED = "SUSPENDED", "Suspendido"
 
 
+class Role(models.TextChoices):
+    """Names of the default roles. Each one is a Django Group (created by a data migration)."""
+
+    ADMIN = "admin", "Administrador"
+    TEACHER = "teacher", "Docente"
+    STUDENT = "student", "Estudiante"
+
+
 class UserManager(BaseUserManager):
     """Manager for `User`, which logs in with email instead of a username.
 
