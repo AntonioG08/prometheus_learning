@@ -28,7 +28,7 @@ const itemBase = "flex w-full items-center gap-3 rounded-xl px-3.5 py-2.5 text-[
 
 export default function Sidebar() {
   return (
-    <aside className="sticky top-0 hidden h-screen w-[216px] shrink-0 flex-col overflow-y-auto bg-gradient-to-b from-[#1d2150] to-[#15183a] px-3 py-5 2xl:w-[248px] 2xl:px-4 lg:flex">
+    <aside className="sticky top-0 hidden h-[calc(100vh/var(--fit-scale))] w-[216px] shrink-0 flex-col overflow-y-auto bg-gradient-to-b from-[#1d2150] to-[#15183a] px-3 py-5 2xl:w-[248px] 2xl:px-4 lg:flex">
       <div className="px-2">
         <Logo tone="light" />
       </div>

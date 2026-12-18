@@ -14,7 +14,7 @@ const imageFade = {
 function ScenarioCard({ scenario }: { scenario: PracticeScenario }) {
   return (
     <article className="relative overflow-hidden rounded-2xl border border-indigo-100 bg-gradient-to-r from-[#f1f2fe] to-[#e9ebfd]">
-      <div className="absolute inset-y-0 right-0 w-[52%]" style={imageFade}>
+      <div className="absolute inset-y-0 right-0 w-[48%]" style={imageFade}>
         <SmartImage
           src={scenario.imageUrl}
           alt=""
@@ -24,7 +24,7 @@ function ScenarioCard({ scenario }: { scenario: PracticeScenario }) {
           }
         />
       </div>
-      <div className="relative w-[64%] max-w-[330px] px-4 py-2.5">
+      <div className="relative w-[56%] max-w-[330px] px-4 py-2.5">
         <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-100 px-2.5 py-0.5 text-xs font-medium text-indigo-700">
           <RobotChipIcon className="h-3.5 w-3.5" />
           Escenario interactivo
