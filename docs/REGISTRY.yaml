@@ -4,7 +4,7 @@
 # ADRs: propuesto | aceptado | rechazado | reemplazado
 
 version: 1
-updated: 2026-12-16
+updated: 2026-12-18
 
 documents:
   - id: docs-index
@@ -45,6 +45,13 @@ documents:
     status: borrador
     path: product/ai-practice-feasibility.md
     related: [product-brief]
+
+  - id: roadmap
+    title: Roadmap del POC (demo con DataPulse)
+    type: product
+    status: aprobado
+    path: product/roadmap.md
+    related: [product-brief, ai-practice-feasibility]
 
   - id: glossary
     title: Glosario
