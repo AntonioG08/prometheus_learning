@@ -9,3 +9,9 @@ Una carpeta por funcionalidad: `NNN-nombre/` (ver [`CONVENCIONES.md`](../CONVENC
 | `tasks.md` | ¿En qué pasos? Tareas pequeñas y verificables |
 
 No se implementa código sin los tres archivos aprobados.
+
+## Specs
+
+| Spec | Estado | Resumen |
+|---|---|---|
+| [`001-authentication`](001-authentication/) | implementado | Registro, login, perfil y logout con JWT (backend + frontend) |

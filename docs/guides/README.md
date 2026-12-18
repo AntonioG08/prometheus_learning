@@ -1,5 +1,8 @@
 # guides/
 
-Guías prácticas para trabajar en el proyecto: instalación local, cómo correr pruebas, cómo contribuir.
+Guías prácticas para trabajar en el proyecto.
 
-Se crearán cuando exista el primer código ejecutable.
+| Guía | Contenido |
+|---|---|
+| [`local-setup.md`](local-setup.md) | Instalar y correr backend y frontend en tu máquina |
+| [`contributing.md`](contributing.md) | Ramas, commits, pull requests y revisiones |

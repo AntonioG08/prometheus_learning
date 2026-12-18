@@ -2,12 +2,10 @@
 
 Modelo de dominio: entidades, reglas de negocio e invariantes, separados por área. Aquí vive el **lenguaje común** del producto (glosario), que debe usarse igual en specs, código y conversaciones.
 
-Áreas iniciales previstas:
-
-| Área | Archivo previsto | Contenido |
+| Área | Archivo | Estado |
 |---|---|---|
-| Glosario | `glossary.md` | Términos del dominio y su significado exacto |
-| Práctica | `practice.md` | Escenario de práctica, sesión, modo, evaluación, debrief |
-| Contenido | `content.md` | Cursos y lecciones |
-| Identidad | `identity.md` | Usuarios y roles |
-| Inscripción | `enrollment.md` | Quién tiene acceso a qué, por qué y bajo qué condiciones |
+| Glosario | [`glossary.md`](glossary.md) | borrador |
+| Identidad | [`identity.md`](identity.md) | implementado (app `accounts`) |
+| Práctica | `practice.md` | planeado: escenario de práctica, sesión, modo, evaluación, debrief |
+| Contenido | `content.md` | planeado: cursos y lecciones |
+| Inscripción | `enrollment.md` | planeado, fuera del POC: quién tiene acceso a qué y por qué |

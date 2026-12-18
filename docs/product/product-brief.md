@@ -1,6 +1,6 @@
 # Brief de producto: Prometheus
 
-> **Estado:** borrador · **Última actualización:** 2026-12-10 · **Autor:** Antonio Gómez Ruiz
+> **Estado:** borrador · **Última actualización:** 2026-12-16 · **Autor:** Antonio Gómez Ruiz
 
 ---
 
@@ -144,6 +144,21 @@ El modelo de negocio está por definir.
 
 **Objetivo:** demostrar el potencial comercial del producto para obtener el apoyo de **DataPulse**.
 
+### Hito y equipo
+
+- **Demo:** reunión presencial con DataPulse, **alrededor del 15 al 20 de enero de 2027**.
+- **Equipo:** Antonio Gómez Ruiz y un segundo desarrollador (desde el 2026-12-16).
+- **Infraestructura:** sin recursos en la nube por ahora; la demo puede correr en local. El código vive en un repositorio privado de GitHub.
+- **Calendario:** unas 4.5 semanas con vacaciones de diciembre de por medio, es decir, unas **3 semanas efectivas**. Propuesta: congelar el alcance alrededor del **10 de enero** y dedicar los últimos días a ensayar la demo y grabar el video de respaldo.
+
+### Alcance acordado para la demo (2026-12-16)
+
+- Un **curso pequeño** alojado en la plataforma (pocas lecciones de solo lectura).
+- **2 o 3 escenarios de práctica** con el experto de IA (por ejemplo: restaurante en coach y en simulación, y el médico de urgencias).
+- Login y perfil (ya construidos, [spec 001](../specs/001-authentication/)).
+
+Propuesta para ahorrar tiempo (por decidir en el roadmap): usar el **admin de Django como editor de escenarios** en la demo en lugar de construir un formulario propio.
+
 ### Guion de la demo (propuesta)
 1. Un estudiante estudia una lección de idiomas.
 2. Practica el mismo tema en **modo coach**: la IA lo corrige durante la conversación.
@@ -196,7 +211,7 @@ Mensaje de la demo: **el diseño del experto es el producto; el motor sirve para
 
 1. ¿La docente de idiomas participa como **aliada de diseño** del POC (contenido real y retroalimentación)?
 2. ¿Qué idioma y nivel tendrá la lección de la demo?
-3. ¿Qué proveedor(es) de IA y voz se usarán?
+3. ¿Qué proveedor(es) de IA y voz se usarán? Candidatos: Gemini Live y OpenAI Realtime; se decide con el spike (ver [`ai-practice-feasibility.md`](ai-practice-feasibility.md)).
 4. ¿Cuál será el modelo de negocio (suscripción, por estudiante, comisión, institucional)?
 5. ¿El nombre comercial será "Prometheus"?
 
@@ -204,7 +219,8 @@ Mensaje de la demo: **el diseño del experto es el producto; el motor sirve para
 
 ## 15. Siguientes pasos
 
-1. Revisar y aprobar este brief.
-2. Definir el glosario y el dominio de práctica (`domains/`).
-3. Escribir la primera spec del POC (`specs/001-.../`).
-4. Registrar los primeros ADRs.
+1. ~~Escribir la primera spec~~: [spec 001, autenticación](../specs/001-authentication/), implementada.
+2. ~~Registrar los primeros ADRs~~: [ADRs 001 a 009](../decisions/).
+3. ~~Glosario~~: [`domains/glossary.md`](../domains/glossary.md).
+4. Roadmap hacia la demo (`roadmap.md`).
+5. Dominio de práctica (`domains/practice.md`) y spec del spike de la llamada de práctica.

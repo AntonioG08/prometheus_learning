@@ -1,9 +1,10 @@
 # Registro de documentos de Prometheus
 # Todo documento nuevo se agrega aquí en el mismo cambio (ver CONVENCIONES.md).
-# Estados: borrador | en revisión | aprobado | implementado | obsoleto | reemplazado
+# Estados: borrador | en revisión | aprobado | implementado | obsoleto | reemplazado | histórico
+# ADRs: propuesto | aceptado | rechazado | reemplazado
 
 version: 1
-updated: 2026-12-10
+updated: 2026-12-16
 
 documents:
   - id: docs-index
@@ -37,3 +38,114 @@ documents:
     status: borrador
     path: product/product-brief.md
     related: [constitution]
+
+  - id: ai-practice-feasibility
+    title: Factibilidad de la llamada de práctica con IA
+    type: product
+    status: borrador
+    path: product/ai-practice-feasibility.md
+    related: [product-brief]
+
+  - id: glossary
+    title: Glosario
+    type: domain
+    status: borrador
+    path: domains/glossary.md
+
+  - id: domain-identity
+    title: Dominio de identidad
+    type: domain
+    status: implementado
+    path: domains/identity.md
+    related: [spec-001, adr-003, adr-004]
+
+  - id: spec-001
+    title: "Spec 001: autenticación"
+    type: spec
+    status: implementado
+    path: specs/001-authentication/
+    related: [domain-identity, adr-003, adr-004, adr-005, adr-007, adr-008, adr-009]
+
+  - id: adr-001
+    title: Estructura de repositorios
+    type: adr
+    status: aceptado
+    path: decisions/001-repository-structure.md
+
+  - id: adr-002
+    title: Modos de práctica como configuración
+    type: adr
+    status: aceptado
+    path: decisions/002-practice-modes-as-configuration.md
+
+  - id: adr-003
+    title: Modelo de usuario propio
+    type: adr
+    status: aceptado
+    path: decisions/003-custom-user-model.md
+
+  - id: adr-004
+    title: Autenticación con JWT
+    type: adr
+    status: aceptado
+    path: decisions/004-jwt-authentication.md
+
+  - id: adr-005
+    title: Hexagonal pragmático en el backend
+    type: adr
+    status: aceptado
+    path: decisions/005-pragmatic-hexagonal-backend.md
+
+  - id: adr-006
+    title: SQLite en local, PostgreSQL como destino
+    type: adr
+    status: aceptado
+    path: decisions/006-database-sqlite-local-postgresql-target.md
+
+  - id: adr-007
+    title: Stack del frontend
+    type: adr
+    status: aceptado
+    path: decisions/007-frontend-stack.md
+
+  - id: adr-008
+    title: Proxy de desarrollo en lugar de CORS
+    type: adr
+    status: aceptado
+    path: decisions/008-dev-proxy-instead-of-cors.md
+
+  - id: adr-009
+    title: Tokens en localStorage durante el POC
+    type: adr
+    status: aceptado
+    path: decisions/009-token-storage-localstorage-poc.md
+
+  - id: guide-local-setup
+    title: Guía de instalación local
+    type: guide
+    status: borrador
+    path: guides/local-setup.md
+
+  - id: guide-contributing
+    title: Guía de contribución
+    type: guide
+    status: borrador
+    path: guides/contributing.md
+
+  - id: history-project-log
+    title: Bitácora del proyecto (tickets 00 a 02)
+    type: history
+    status: borrador
+    path: history/2026-12-16-project-log.md
+
+  - id: history-initial-brainstorm
+    title: Lluvia de ideas inicial (en inglés)
+    type: history
+    status: histórico
+    path: history/2026-12-10-initial-brainstorm.md
+
+  - id: templates
+    title: Plantillas
+    type: templates
+    status: borrador
+    path: templates/
